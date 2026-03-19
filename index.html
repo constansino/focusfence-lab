@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusFence Lab</title>
+    <meta
+      name="description"
+      content="FocusFence Lab turns a noisy project queue into a protected focus lane, an outside-the-fence list, a risk note, and a forwardable client update."
+    />
+    <meta property="og:title" content="FocusFence Lab" />
+    <meta
+      property="og:description"
+      content="Build a clean execution fence around the work that actually matters now."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="beam beam-a"></div>
+    <div class="beam beam-b"></div>
+    <main class="page">
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Execution boundaries for freelancers and lean teams</p>
+          <h1>FocusFence Lab</h1>
+          <p class="hero-text">
+            Turn a crowded work queue into a protected focus lane, a list of
+            tasks outside the fence, a delivery-risk note, and a message you
+            can send without rewriting.
+          </p>
+        </div>
+        <div class="hero-side">
+          <p class="mini-label">Useful for</p>
+          <ul>
+            <li>projects getting buried under extras</li>
+            <li>retainers with too many active asks</li>
+            <li>delivery teams protecting one deadline at a time</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <section class="panel input-panel">
+          <div class="section-head">
+            <h2>Input</h2>
+            <p>Describe the project, the queue, and what must stay protected.</p>
+          </div>
+
+          <form id="fenceForm">
+            <label>
+              Project or account
+              <input
+                id="project"
+                name="project"
+                type="text"
+                placeholder="Campaign launch sprint"
+              />
+            </label>
+
+            <label>
+              Current goal
+              <input
+                id="goal"
+                name="goal"
+                type="text"
+                placeholder="Ship the launch-critical assets by Friday"
+              />
+            </label>
+
+            <label>
+              Task queue
+              <textarea
+                id="tasks"
+                name="tasks"
+                rows="6"
+                placeholder="Finalize landing page hero&#10;Approve ad copy&#10;Resize social images&#10;Clean reporting labels&#10;Polish internal notes"
+              ></textarea>
+            </label>
+
+            <label>
+              What must stay inside the fence?
+              <input
+                id="focusRule"
+                name="focusRule"
+                type="text"
+                placeholder="Anything directly tied to launch traffic and conversion"
+              />
+            </label>
+
+            <label>
+              Main constraint
+              <input
+                id="constraint"
+                name="constraint"
+                type="text"
+                placeholder="Only one review window remains before launch"
+              />
+            </label>
+
+            <label>
+              Risk if focus breaks
+              <input
+                id="risk"
+                name="risk"
+                type="text"
+                placeholder="Launch slips and too many low-value tasks dilute quality"
+              />
+            </label>
+
+            <div class="actions">
+              <button type="submit">Build Focus Fence</button>
+              <button type="button" id="sampleBtn" class="ghost">Load Sample</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel output-panel">
+          <div class="section-head">
+            <h2>Output</h2>
+            <p>Copy these blocks into email, Slack, Notion, or your project memo.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-head">
+                <h3>Protected Focus Lane</h3>
+                <button data-copy="lane">Copy</button>
+              </div>
+              <pre id="lane"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Outside the Fence</h3>
+                <button data-copy="outside">Copy</button>
+              </div>
+              <pre id="outside"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Risk Note</h3>
+                <button data-copy="riskNote">Copy</button>
+              </div>
+              <pre id="riskNote"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Client Update</h3>
+                <button data-copy="message">Copy</button>
+              </div>
+              <pre id="message"></pre>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <footer class="panel footer">
+        <div>
+          <p class="mini-label">Crypto payout wallet</p>
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+        </div>
+        <button id="copyWallet" class="ghost">Copy Wallet</button>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
